@@ -1,0 +1,32 @@
+#credentials{
+    border-radius: 5px;
+    background-color: lightgray;
+    margin-bottom: 10px;
+}
+.button{
+    margin: 10px;
+    width: 400px;
+    border-radius: 0%;
+    height: 40px;
+    background-color: rgb(50, 102, 245);
+    color: white;
+}
+
+#div_main{
+    margin-top: 100px;
+}
+#main_fieldset{
+   border-radius: 5%;
+}
+#principal{
+    
+}
+#paragraph{
+    
+}
+#grey{
+    background-color: rgb(249, 250, 252);
+}
+.start-left{
+    margin-left: 10px;
+}
