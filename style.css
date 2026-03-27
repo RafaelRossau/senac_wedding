@@ -1,3 +1,8 @@
+* {
+    margin:0;
+
+}
+
 #credentials{
     border-radius: 5px;
     background-color: lightgray;
@@ -17,6 +22,8 @@
 }
 #main_fieldset{
    border-radius: 5%;
+   height: 50vh;
+   box-shadow: 1px 1px 3px black;
 }
 #principal{
     
@@ -30,3 +37,4 @@
 .start-left{
     margin-left: 10px;
 }
+
