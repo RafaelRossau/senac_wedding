@@ -1,9 +1,33 @@
 aside{
+    padding: 0;
     height: 100vh;
     background-color: rgb(1, 30, 75);
-    width: 20vw;
-    
+    color: white;
 }
 section{
-    width: 80vw;
+    background-color: white;
+    height: 100vh;
+}
+#side_bar_two{
+    margin-top: 20px;
+}
+.button{
+    background-color: rgb(1, 30, 75);
+}
+#S{
+    width: 40px;
+    height: 40px;
+}
+#role{
+    color: grey;
+    margin-top: -20px;
+    margin-left: -10px;
+}
+#user_main{
+    margin-top: 170%;
+    box-shadow: 5px 5px 10px rgb(0, 0, 0);
+    height: 50px;
+}
+#user{
+    margin-left: -100px;
 }
