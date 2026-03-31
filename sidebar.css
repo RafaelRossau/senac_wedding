@@ -1,0 +1,31 @@
+aside{
+    padding: 0;
+    height: 100vh;
+    background-color: rgb(1, 30, 75);
+    color: white;
+    width: 20vw;
+    position: fixed;
+}
+#S{
+    width: 40px;
+    height: 40px;
+}
+#role{
+    color: grey;
+    margin-top: -20px;
+    margin-left: -10px;
+}
+#user_main{
+    margin-top: 170%;
+    box-shadow: 5px 5px 10px rgb(0, 0, 0);
+    height: 50px;
+}
+#user{
+    margin-left: -100px;
+}
+section{
+    background-color: white;
+    height: 100vh;
+    width: 80vw;
+    margin-left: 16vw;
+}
